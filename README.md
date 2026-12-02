@@ -67,6 +67,7 @@ Quick wins: add a city in `src/cities.js`, improve Kazakh/Russian text in `src/i
 | [docs/swot-positioning.md](docs/swot-positioning.md) | Competitors, SWOT, positioning |
 | [docs/architecture.md](docs/architecture.md) | How the code is organised |
 | [docs/limitations.md](docs/limitations.md) | Known limits and risks |
+| [docs/ai-disclosure.md](docs/ai-disclosure.md) | Which AI tools we used and for what |
 
 ## Project structure
 ```
@@ -81,16 +82,16 @@ scripts/      deploy-oci.sh (build + upload to the OCI server)
 
 ## Team members & roles
 
-
 | Name | GitHub | Role | Contributions |
 |---|---|---|---|
 | Akbota Imangali | @akbotaimangali | Dev (core) | repo setup, last updated, Pages, CI |
 | Beisenbay Dariga | @darigabeisenbay | Dev (UI) | new cities + tests, mobile layout |
 | Leila Bakhytzhan | @Leilaa-g | PM / Analyst | problem, sources, SWOT, SIS table |
 | Maral Baigoz | @maralbaigoz | Designer / Docs | prototype, README, AI disclosure, i18n |
+| Ulanuly Alibi | @Uranury | Dev (infrastructure) | OpenTofu config, OCI self-hosting, deploy script |
 
 ## AI usage disclosure
-_TODO: edit to match what your team really did._ See [docs/ai-disclosure.md](docs/ai-disclosure.md).
+We used Claude (Anthropic) for a first version of the code and documentation, Git/GitHub guidance and the prototype mockup. All code was reviewed and tested by the team, and all analysis and final decisions are our own. Details: [docs/ai-disclosure.md](docs/ai-disclosure.md).
 
 ## Acknowledgements
 Data: [Open-Meteo](https://open-meteo.com). Charts: [Chart.js](https://www.chartjs.org). Build tool: [Vite](https://vite.dev).
